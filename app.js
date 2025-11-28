@@ -16,14 +16,19 @@ const dadosDoCep = {
     estado: resposta.estado,
     uf: resposta.uf
 }
+inserirDados(dadosDoCep)
 
-enderecoUsuario.rua.innerText = dadosDoCep.rua
-enderecoUsuario.bairro.innerText = dadosDoCep.bairro
-enderecoUsuario.cidade.innerText = dadosDoCep.cidade
-
-enderecoUsuario.estado.innerText = dadosDoCep.estado
 console.log(dadosDoCep)
 //return resposta
 }
 
 consultarCEP(enderecoUsuario.cep);
+
+
+
+function inserirDados(dadosDoCep){
+enderecoUsuario.rua.innerText = dadosDoCep.rua
+enderecoUsuario.bairro.innerText = dadosDoCep.bairro
+enderecoUsuario.cidade.innerText = dadosDoCep.cidade
+enderecoUsuario.estado.innerText = dadosDoCep.estado
+}
